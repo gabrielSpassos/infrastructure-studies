@@ -61,6 +61,11 @@ sudo nginx -t
 sudo systemctl reload nginx
 ```
 
+Stop Nginx:
+```bash
+sudo systemctl stop nginx
+```
+
 The configuration creates two virtual hosts:
 
 - `app1.test` proxies requests to `127.0.0.1:5001`.
