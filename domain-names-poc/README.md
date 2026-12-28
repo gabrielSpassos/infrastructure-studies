@@ -39,17 +39,7 @@ After local name resolution and Nginx are configured, opening `http://app1.test`
 
 ## Run the Python Servers
 
-The project uses only the Python standard library. Start both server instances with:
-
 ```bash
 ./start-servers.sh
 ```
 
-The script starts `app.py` on ports `5001` and `5002`. In another terminal, check the responses:
-
-```bash
-curl http://127.0.0.1:5001
-curl http://127.0.0.1:5002
-```
-
-Each response includes the port of the server that handled the request. Press `Ctrl+C` in the first terminal to stop both instances.
